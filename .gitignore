@@ -1,0 +1,5 @@
+data/elliptic_txs_features.csv
+data/elliptic_txs_features.csv
+.venv/
+.env
+__pycache__/

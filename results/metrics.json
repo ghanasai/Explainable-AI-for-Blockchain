@@ -1,0 +1,76 @@
+{
+  "metrics": {
+    "accuracy": 0.9173965206958609,
+    "precision": 0.41824249165739713,
+    "recall": 0.6943674976915974,
+    "f1": 0.5220409580006942,
+    "roc_auc": 0.8839757496140124
+  },
+  "top_shap_features": [
+    {
+      "feature": "feat_120",
+      "mean_abs_shap": 0.007415816383188139
+    },
+    {
+      "feature": "feat_17",
+      "mean_abs_shap": 0.005257694205884327
+    },
+    {
+      "feature": "feat_94",
+      "mean_abs_shap": 0.004371565263063771
+    },
+    {
+      "feature": "feat_41",
+      "mean_abs_shap": 0.004264857239025339
+    },
+    {
+      "feature": "feat_119",
+      "mean_abs_shap": 0.0038959760363104653
+    },
+    {
+      "feature": "feat_11",
+      "mean_abs_shap": 0.003582757834602196
+    },
+    {
+      "feature": "feat_133",
+      "mean_abs_shap": 0.0034753405732113165
+    },
+    {
+      "feature": "feat_3",
+      "mean_abs_shap": 0.0031533804961049747
+    },
+    {
+      "feature": "feat_141",
+      "mean_abs_shap": 0.0030046898268552753
+    },
+    {
+      "feature": "feat_54",
+      "mean_abs_shap": 0.0028359068662245383
+    },
+    {
+      "feature": "feat_73",
+      "mean_abs_shap": 0.002739509162081594
+    },
+    {
+      "feature": "feat_5",
+      "mean_abs_shap": 0.0025425988638352274
+    },
+    {
+      "feature": "feat_84",
+      "mean_abs_shap": 0.0025154017425719276
+    },
+    {
+      "feature": "feat_163",
+      "mean_abs_shap": 0.002461639781924205
+    },
+    {
+      "feature": "feat_32",
+      "mean_abs_shap": 0.0023596271134516586
+    }
+  ],
+  "num_nodes": 203769,
+  "num_edges": 468710,
+  "num_features": 165,
+  "num_train": 29894,
+  "num_test": 16670
+}
