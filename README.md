@@ -338,10 +338,6 @@ Potential applications include:
 Symbiosis Institute of Technology, Hyderabad Campus  
 Symbiosis International (Deemed University), Hyderabad, India
 
-**Rajanikanth Aluvalu**  
-Symbiosis Institute of Technology, Hyderabad Campus  
-Symbiosis International (Deemed University), Hyderabad, India
-
 **Mallellu Sai Prashanth**  
 Symbiosis Institute of Technology, Hyderabad Campus  
 Symbiosis International (Deemed University), Hyderabad, India
